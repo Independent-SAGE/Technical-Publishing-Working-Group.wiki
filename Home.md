@@ -12,9 +12,5 @@ Welcome to the Technical-Publishing-Working-Group wiki!
 * ORCID
 * Git - Lab/Hub
 
-## Workflow options
-
-## Documentation
-
 
 
