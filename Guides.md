@@ -1,0 +1,1 @@
+* Amazon Kindle 2019 - https://kindlegen.s3.amazonaws.com/AmazonKindlePublishingGuidelines.pdf
