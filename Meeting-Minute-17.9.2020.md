@@ -2,7 +2,7 @@
 
 Attending: @mrchristian @rqpe @johanneswilm
 
-Where: Jitsi
+Where: Jitsi https://meet.jit.si/iSTPWG 
 
   - Enable EuroPMC Bibtex citation feed to Fidus Writer - There is a Python module that can convert EuroPMC citation API to Bibtex https://pypi.org/project/pubmed-bibtex/ and https://www.bioinformatics.org/texmed/ - we need to know from @ptinnemann is search for public health. And second if #openVirus @petermr can advise on question. Car: https://github.com/orgs/Independent-SAGE/projects/2#card-45796600
   - Write up 'Rapid Publishing Workflow' - since reports can be made in one Fidus Doc the process is easier for an Adaptive CSS layout in Vivlio
