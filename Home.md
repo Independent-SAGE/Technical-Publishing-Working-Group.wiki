@@ -6,7 +6,7 @@ Welcome to the Technical-Publishing-Working-Group wiki!
 
 ## Resources
 
-* Zotero
+* Zotero - Group: https://www.zotero.org/groups/2540163/independent_sage/collections/IGE49PIF
 * Zenodo
 * CodiMD
 * Chat 
