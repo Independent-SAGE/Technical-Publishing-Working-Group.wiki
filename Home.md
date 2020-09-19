@@ -1,5 +1,9 @@
 Welcome to the Technical-Publishing-Working-Group wiki!
 
+## Meetings and minutes
+
+  - 17.9 17:00 UTC [Minutes](17.9.2020)
+
 ## Resources
 
 * Zotero
