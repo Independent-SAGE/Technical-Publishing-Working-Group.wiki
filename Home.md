@@ -8,13 +8,13 @@ Welcome to the Technical-Publishing-Working-Group wiki!
 
 * Zotero - Group: https://www.zotero.org/groups/2540163/independent_sage/collections/IGE49PIF
 * Zenodo - Collection https://zenodo.org/communities/independent-sage/?page=1&size=20
-* CodiMD
+* CodiMD - 
 * Chat - 
-* Issues / task tracker - 
-* ISBN
-* DOI
-* ORCID
-* Git - Lab/Hub
+* Issues / task tracker (Project) - 
+* ISBN -
+* DOI - 
+* ORCID - 
+* GitLab/Hub -
 
 
 
