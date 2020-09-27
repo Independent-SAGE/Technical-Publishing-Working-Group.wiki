@@ -12,8 +12,8 @@ Any questions - raise an issue or ask on Element chat room #iSTPWG:matrix.org ht
 
 ## Main catalogue
 
-* Element - (embedded Ethercalc Spreadsheet) #iSTPWG:matrix.org https://matrix.to/#/!mAcobxVqDiVFbcVAUf:matrix.org?via=matrix.org
-* Ethercalc Spreadsheet direct - https://ethercalc.net/!mAcobxVqDiVFbcVAUf:matrix.org_Report_Metdata
+* Element (chat) - (embedded Ethercalc Spreadsheet) #iSTPWG:matrix.org https://matrix.to/#/!mAcobxVqDiVFbcVAUf:matrix.org?via=matrix.org
+* Ethercalc Spreadsheet direct - in above chat
 * Zotero - https://www.zotero.org/groups/2540163/independent_sage/collections/IGE49PIF
 * Zenodo - https://zenodo.org/communities/independent-sage/?page=1&size=20
 * WBM - 
