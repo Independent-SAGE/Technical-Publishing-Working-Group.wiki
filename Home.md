@@ -1,8 +1,11 @@
 Welcome to the Technical-Publishing-Working-Group wiki!
 
+Ethercalc Spreadsheet direct - https://ethercalc.net/!mAcobxVqDiVFbcVAUf:matrix.org_Report_Metdata
+
 ## Meetings and minutes
 
-  - 17.9 17:00 UTC [Minutes](Meeting-Minute-17.9.2020)
+ - 24.10 13:00-17:00 UTC Crowd Catalog Session  
+ - 17.9 17:00 UTC [Minutes](Meeting-Minute-17.9.2020)
 
 ## Blog
 
